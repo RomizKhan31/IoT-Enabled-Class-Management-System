@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "220678594494",
+    "project_id": "class-management-system-b4e84",
+    "storage_bucket": "class-management-system-b4e84.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:220678594494:android:a485832a50865dbd4ba3ef",
+        "android_client_info": {
+          "package_name": "com.example.class_management_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxIZ0vBH1U9yg5xny6bxnbWG9hmTvmMVo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

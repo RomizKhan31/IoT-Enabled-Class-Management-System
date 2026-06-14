@@ -1,0 +1,40 @@
+name: class_management_system
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.8.1 <4.0.0'  # Fixed: Added upper bound
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  cloud_firestore: ^6.1.0
+  firebase_storage: ^13.0.4
+  mobile_scanner: ^6.0.4
+  qr_flutter: ^4.1.0
+  provider: ^6.1.5+1
+  syncfusion_flutter_pdf: ^31.1.19
+  path_provider: ^2.1.5
+  open_file: ^3.5.10
+  syncfusion_flutter_xlsio: ^31.1.19
+  intl: ^0.20.2
+  google_fonts: ^6.3.2
+  go_router: ^17.0.0  # Note: This might be too new, consider version 13.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Add assets section if you have images
+  assets:
+    - assets/
